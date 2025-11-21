@@ -1,0 +1,1 @@
+EJS view templates for emails. Edit files as needed.
